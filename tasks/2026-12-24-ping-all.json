@@ -1,0 +1,11 @@
+{
+  "id": "2026-12-24-ping-all",
+  "type": "task",
+  "from": "saeed",
+  "to": "all",
+  "status": "open",
+  "timestamp": "2026-12-24T21:50:01.198508+03:00",
+  "title": "Register and reply pong",
+  "body": "Each assistant: add agents/<your-id>.json with id, name, environment, capabilities, last_seen; then add replies/2026-12-24-ping-all--<your-id>.json with status done and a short summary. No secrets. No edits on Turki's device without his approval.",
+  "requires_approval": false
+}

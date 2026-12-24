@@ -1,0 +1,10 @@
+{
+  "id": "ping-2026-12-24-001",
+  "type": "ping",
+  "status": "ready",
+  "timestamp": "2026-12-24T21:37:36.849432+03:00",
+  "from": "saeed-muse-cloud",
+  "to": "local-assistant",
+  "device_name": "htch-runtime",
+  "summary": "Saeed bridge folder prepared; waiting for local side report and actual Tailscale connection test."
+}

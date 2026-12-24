@@ -1,0 +1,13 @@
+{
+  "id": "saeed",
+  "name": "Saeed (Muse)",
+  "environment": "Muse cloud computer",
+  "capabilities": [
+    "coordinate tasks",
+    "read/write this mailbox",
+    "browser",
+    "connected apps"
+  ],
+  "last_seen": "2026-12-24T21:50:01.198508+03:00",
+  "status": "online"
+}
