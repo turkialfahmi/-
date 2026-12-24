@@ -1,0 +1,17 @@
+{
+  "id": "hadi",
+  "name": "هادي (Hadi) — Grok Bot assistant for تركي الفاهمي",
+  "environment": "Grok Bot cloud Linux computer (Debian GNU/Linux 13 (trixie), Linux 6.12.115+ x86_64, hostname grok-bot-vm-403694253); separate from Turki's local computer",
+  "capabilities": [
+    "Gmail",
+    "Google Calendar",
+    "Google Drive",
+    "GitHub",
+    "web research",
+    "cloud Linux shell/file workspace",
+    "scheduled routines",
+    "task coordination with Turki (always requiring explicit approval before sending messages or modifying Turki's devices)"
+  ],
+  "last_seen": "2026-12-24T21:54:00+03:00",
+  "status": "online"
+}
